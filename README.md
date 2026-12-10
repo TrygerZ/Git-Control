@@ -158,7 +158,7 @@ Git Control contributes the following settings under `gitControl.*`:
 |---|---|---|---|---|
 | `gitControl.gitPath` | string | `""` | Absolute path to the Git executable. When left empty, uses `git` from system PATH. | Machine |
 | `gitControl.commitLimit` | number | `10000` | Maximum number of commits loaded into the graph canvas (100 to 10000). | Window |
-| `gitControl.pageSize` | number | `500` | Number of commits retrieved per page during historical data fetch. | Window |
+| `gitControl.pageSize` | number | `50` | Number of commits retrieved per page during historical data fetch. | Window |
 | `gitControl.showIgnoredFiles` | boolean | `false` | When enabled, shows gitignored files in the Pending Changes panel. | Window |
 | `gitControl.githubApiUrl` | string | `https://api.github.com` | Base URL for GitHub API requests. Customize when connecting to GitHub Enterprise. | Machine |
 | `gitControl.fetchStalenessMs` | number | `300000` | Milliseconds after which cached remote status is treated as stale (default: 5 minutes). | Window |
