@@ -5,6 +5,15 @@ All notable changes to the "Git Control" extension will be documented in this fi
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.27.1] - 2026-12-10
+
+### Changed
+- Replace the extension Marketplace logo (`resources/icon.png`) with the 128x128 transparent GC Track Monogram emblem combining the protective `C` arc, horizontal 2D lane palette (`#4e9bff`, `#f2994a`, `#27ae60`), and `HEAD` ring on a dark obsidian squircle.
+- Update the VS Code Activity Bar sidebar icon (`resources/icon.svg`) and matching 16x16 Source Control title bar and editor tab icons (`resources/graph-dark.svg`, `resources/graph-light.svg`) to the monochrome GC Track Monogram vector mark.
+
+### Fixed
+- Sync the documented `gitControl.pageSize` default in `README.md` (`50`) with `package.json`.
+
 ## [3.27.0] - 2026-11-22
 
 ### Added
